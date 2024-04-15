@@ -2,3 +2,5 @@ In order to use Google Sheets as a basis for translating files, we need to be ab
 Unfortunately Google sheets tends to be very bad at this, even with tricks such as giving a non-existent separator character. <br>
 Excel is also better than google at importing text to a single column, but on the way to Google it might still remove extra spaces. <br>
 One way to fix this is to put a quote sign in the beginning of each line - this will import the line as is. You can remove it later in sheets.
+
+Lines starting with a single quote sign should always start with two for the quote to appear in the game.
