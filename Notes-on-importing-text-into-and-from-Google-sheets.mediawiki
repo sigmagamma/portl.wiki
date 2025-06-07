@@ -5,6 +5,14 @@ One way to fix this is to put a quote sign in the beginning of each line - this 
 
 Lines starting with a single quote sign should always start with two for the quote to appear in the game.
 
+Simpler solution:
+
+* Open file in text editor
+* regexp replace ^ with '
+* save somewhere
+* import file from sheets with a non-existing separator
+* remove '
+
 
 Sometimes values do not get downloaded from CSV. Solution is to use number-plain text format.
 https://stackoverflow.com/questions/71315024/google-sheets-csv-download-does-not-work-with-different-data-types-in-column
